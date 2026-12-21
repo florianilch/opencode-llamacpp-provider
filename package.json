@@ -32,9 +32,6 @@
     "lint:extra": "oxlint -W suspicious -W perf; publint",
     "test": "bun test"
   },
-  "dependencies": {
-    "@opencode/plugin": "^2.3.0"
-  },
   "devDependencies": {
     "@types/bun": "~1.4.4",
     "effect": "4.1.0",
@@ -45,6 +42,7 @@
     "typescript": "~7.0.2"
   },
   "peerDependencies": {
+    "@opencode/plugin": "^2.3.0",
     "effect": "^4.1.0"
   },
   "packageManager": "bun@1.4.4"
